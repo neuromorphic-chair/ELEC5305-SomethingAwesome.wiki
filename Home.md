@@ -7,6 +7,7 @@ TODO: Project description
 ## Data exploration (MATLAB)
 
 ## Data preparation (Python)
+I will need to convert music files into 30 second spectrograms, with 32 filter banks over 0-10kHz. 1 sample per song.
 
 ## Selecting a CNN
 
