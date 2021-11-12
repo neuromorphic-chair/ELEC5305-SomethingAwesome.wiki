@@ -17,7 +17,8 @@ python app.py -t dl -m ../models/custom_cnn_2d.h5 -s ../data/samples/Vader.Into.
 
 Results:
 ```
-../data/samples/Vader.Into.Oblivion.mp3 is a metal song most likely genres are: [('metal', 0.77), ('rock', 0.18), ('classical', 0.02)]
+../data/samples/Vader.Into.Oblivion.mp3 is a metal song most likely genres are:
+[('metal', 0.77), ('rock', 0.18), ('classical', 0.02)]
 ```
 
 ## Data preparation (Python)
