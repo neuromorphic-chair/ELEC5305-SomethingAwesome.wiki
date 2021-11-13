@@ -1,4 +1,4 @@
-# Machine Learning for Music Sub genre Classification
+# Machine Learning for Music Subgenre Classification
 
 This wiki accompanies a project for the fulfillment of ELEC5305 Acoustics, Speech and Signal Processing 2021 Semester 2 _Something Awesome_ project. In this project, I explore classical machine learning and deep learning methods for classifying sub-genres of metal.
 
