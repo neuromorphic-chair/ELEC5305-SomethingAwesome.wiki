@@ -24,7 +24,8 @@ Results:
 ## Data preparation
 For this project a new dataset was created. It contains 62 black metal songs and 229 death metal songs. 
 
-## Classical machine learning (Python)
+## Re-purposing existing work
+### Classical machine learning (Python)
 Since code was already available to analyse music genres by their audio features (e.g. centroid, roll-off, flux, etc.) using classical machine learning, such a model was trained for this new dataset. In total, 134 audio features were extracted, which included summary statistics for:
 * Spectral centroid
 * Spectral roll-off
