@@ -7,6 +7,8 @@ Music genre classification has traditionally been performed by inputting handcra
 
 _Figure 1. Spectral roll-off (the frequency at which 90% of the signal energy is below) for various 20 second segments of black metal songs, death metal songs, and a control song._
 
+You can read my full project proposal [here](https://github.com/neuromorphic-chair/ELEC5305-SomethingAwesome/blob/2ae51cfacbac4b04b7b85de36b18b35da1c3e449/Reports/ELEC5305_Something_Awesome_Proposal.pdf).
+
 ## Prior Work
 To see music classification scripts in action, I decided to test [Hguimaraes](https://github.com/Hguimaraes/gtzan.keras)'s script which allows a sample song to be classified into one of 10 genres. I created a new conda environment for this using python 3.10 and installed librosa and tensorflow. Hguimaraes had two models available, a CNN and an SVM.
 
