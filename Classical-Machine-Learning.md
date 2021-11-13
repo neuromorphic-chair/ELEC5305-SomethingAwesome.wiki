@@ -1,9 +1,8 @@
 ## Data preparation
 For this project a new dataset was created. It contains 62 black metal songs and 229 death metal songs. The music is classified by a simple criteria:
-* **Black Metal---**Songs produced by archetypal 2nd wave black metal bands in the 90s. Includes two bands: Mayhem and Emperor.
-* **Death Metal---**Songs produced by archetypal Floridian death metal bands in the 80s. Includes bands: Death, Morbid Angel, Possessed, Pestilence, Obituary.
+* **Black Metal—** songs produced by archetypal 2nd wave black metal bands in the 90s. Includes two bands: Mayhem and Emperor.
+* **Death Metal—** songs produced by archetypal Floridian death metal bands in the 80s. Includes bands: Death, Morbid Angel, Possessed, Pestilence, Obituary.
 Overall, live recordings were avoided, however demos and splits (with like-sounding bands) were included.
-
 ## Classical machine learning (Python)
 Since code was already available to analyse music genres by their audio features (e.g. centroid, roll-off, flux, etc.) using classical machine learning, such a model was trained for this new dataset. In total, 134 audio features were extracted, which included summary statistics for:
 * Spectral centroid
