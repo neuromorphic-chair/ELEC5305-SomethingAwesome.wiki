@@ -8,7 +8,7 @@ TODO: Project description
 
 
 ## Exploring prior work (Python)
-To see music classification scripts in action, I decided to test [gtzan.keras](https://github.com/Hguimaraes/gtzan.keras)'s script which allows a sample song to be classified into one of 10 genres. I created a new conda environment for this using python 3.10 and installed librosa and tensorflow. gtzan.keras had two models available, a CNN and an SVM.
+To see music classification scripts in action, I decided to test [Hguimaraes](https://github.com/Hguimaraes/gtzan.keras)'s script which allows a sample song to be classified into one of 10 genres. I created a new conda environment for this using python 3.10 and installed librosa and tensorflow. Hguimaraes had two models available, a CNN and an SVM.
 
 Testing the CNN with a [death metal song](https://youtu.be/2gDNvMzfUtU):
 ```
