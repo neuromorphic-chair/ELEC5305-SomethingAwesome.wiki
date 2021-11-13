@@ -20,6 +20,7 @@ Results:
 ../data/samples/Vader.Into.Oblivion.mp3 is a metal song most likely genres are:
 [('metal', 0.77), ('rock', 0.18), ('classical', 0.02)]
 ```
+Hguimaraes's scripts are re-purposed for the challenge of metal sub-genre classification in a later section.
 
 ## Data preparation
 For this project a new dataset was created. It contains 62 black metal songs and 229 death metal songs. 
