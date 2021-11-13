@@ -40,6 +40,9 @@ Since code was already available to analyse music genres by their audio features
 * 13 x MFCCs
 * Tempo (beats per minute)
 
+The results of a variety of classical machine learning methods for my dataset are as follows.
+![](https://github.com/neuromorphic-chair/ELEC5305-SomethingAwesome/blob/6e1a6dc5538aad6e3497954701c718e41b4b9ee5/Reports/ClassicalResults.png)
+
 ## Selecting a CNN
 
 ## Tuning the hyper-parameters
