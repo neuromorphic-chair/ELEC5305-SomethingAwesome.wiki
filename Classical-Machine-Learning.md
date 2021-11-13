@@ -23,3 +23,5 @@ The results of a variety of classical machine learning methods for my dataset ar
 And the confusion matrix for the Support Vector Machine is shown here.
 
 <img src="https://github.com/neuromorphic-chair/ELEC5305-SomethingAwesome/blob/f721030b3631c3dfd417ce5bdb653e3e7e8ad60c/Reports/ClassicalMatrix.PNG" alt="Your image title" width="200"/>
+
+The confusion matrix reveals a blatant issue with the training so far, and that is that the dataset is unbalanced (has too many more examples of one class than the other). Therefore, I should source more data for the smaller class and re-evaluate the results. A discussion over why balancing by culling the dataset is actually overall less beneficial than keeping an unbalanced dataset can be found [here](https://stats.stackexchange.com/questions/227088/when-should-i-balance-classes-in-a-training-data-set).
