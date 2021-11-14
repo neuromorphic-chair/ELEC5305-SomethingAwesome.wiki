@@ -1,0 +1,1 @@
+Notes taken from a Valerio Valardo [video](https://youtu.be/4_SH2nfbQZ8).
