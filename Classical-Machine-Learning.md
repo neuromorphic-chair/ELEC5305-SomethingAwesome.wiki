@@ -36,10 +36,10 @@ The confusion matrix reveals a blatant issue with the training so far, and that 
 ## What features are being learned?
 After finishing this epoch of ML training, I wondered what features were actually the most influential for the ML models. What distinguished the two classes the most? To start with, I re-explored the PCA to see what features influenced its new dimensions. This correlation is shown below
 
-<img src="https://github.com/neuromorphic-chair/ELEC5305-SomethingAwesome/blob/ccaba809e00a5bb3f05219b666223cc88d08a05a/Reports/PCcorrelation.PNG" alt="Your image title" width="200"/>
+<img src="https://github.com/neuromorphic-chair/ELEC5305-SomethingAwesome/blob/ccaba809e00a5bb3f05219b666223cc88d08a05a/Reports/PCcorrelation.PNG" alt="Your image title" width="500"/>
 
 And the histogram for the features which influenced each new axis (of 35 axes) the most is shown below
 
-<img src="https://github.com/neuromorphic-chair/ELEC5305-SomethingAwesome/blob/ccaba809e00a5bb3f05219b666223cc88d08a05a/Reports/PChist.PNG" alt="Your image title" width="200"/>
+<img src="https://github.com/neuromorphic-chair/ELEC5305-SomethingAwesome/blob/ccaba809e00a5bb3f05219b666223cc88d08a05a/Reports/PChist.PNG" alt="Your image title" width="500"/>
 
 This analysis revealed that features 95 and 132 were the most influential on the new axes. Min values were also explored for anti-correlation but they were more sparse (about 11 features shared the most negative correlation).
