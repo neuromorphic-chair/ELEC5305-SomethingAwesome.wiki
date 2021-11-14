@@ -30,3 +30,4 @@ Hguimaraes's scripts are re-purposed for the challenge of metal sub-genre classi
 Go to [Classical Machine Learning chapter](https://github.com/neuromorphic-chair/ELEC5305-SomethingAwesome/wiki/Classical-Machine-Learning).
 
 ## Deep Learning
+Go to [Deep Learning chapter](https://github.com/neuromorphic-chair/ELEC5305-SomethingAwesome/wiki/Deep-learning).
