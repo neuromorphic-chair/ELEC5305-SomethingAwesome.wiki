@@ -44,6 +44,6 @@ And the histogram for the features which influenced each new axis (of 35 axes) t
 
 This analysis revealed that features 95 and 132 were the most influential on the new axes. These features correspond to mfcc_6_skew and tempo.
 * **Skewness** is a measure of the asymmetry of a probability distribution of a real-valued random variable about its mean.
-* **Mel frequency cepstral coefficients** are used to describe the spectral envelope of a signal, sometimes equated to timbre. The Mel scale is preferred as it emphasises auditorily relevant frequencies. Ceps = spec backwards. MFCC extraction involves windowing a signal, applying DFT, taking the log magnitude, warping the frequencies to a Mel scale, and then applying an inverse discrete cosine transform (DCT).
+* **Mel frequency cepstral coefficients** are used to describe the spectral envelope of a signal, sometimes equated to timbre. The Mel scale is preferred as it emphasises auditorily relevant frequencies. Ceps = spec backwards. MFCC extraction involves windowing a signal, applying DFT, taking the log magnitude, warping the frequencies to a Mel scale, and then applying an inverse discrete cosine transform (DCT). My notes for MFCCs can be found [here](https://github.com/neuromorphic-chair/ELEC5305-SomethingAwesome/wiki/Mel-Frequency-Cepstral-Coefficients-(MFCCs)).
 
 Min values were also explored for anti-correlation but they were more sparse (about 11 features shared the most negative correlation).
