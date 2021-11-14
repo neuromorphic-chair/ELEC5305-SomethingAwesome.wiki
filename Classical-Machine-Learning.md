@@ -32,3 +32,14 @@ And the confusion matrix for the Support Vector Machine is shown here.
 <img src="https://github.com/neuromorphic-chair/ELEC5305-SomethingAwesome/blob/f721030b3631c3dfd417ce5bdb653e3e7e8ad60c/Reports/ClassicalMatrix.PNG" alt="Your image title" width="200"/>
 
 The confusion matrix reveals a blatant issue with the training so far, and that is that the dataset is unbalanced (has too many more examples of one class than the other). Therefore, I should source more data for the smaller class and re-evaluate the results. A discussion over why balancing by culling the dataset is actually overall less beneficial than keeping an unbalanced dataset can be found [here](https://stats.stackexchange.com/questions/227088/when-should-i-balance-classes-in-a-training-data-set).
+
+## What features are being learned?
+After finishing this epoch of ML training, I wondered what features were actually the most influential for the ML models. What distinguished the two classes the most? To start with, I re-explored the PCA to see what features influenced its new dimensions. This correlation is shown below
+
+<img src="https://github.com/neuromorphic-chair/ELEC5305-SomethingAwesome/blob/ccaba809e00a5bb3f05219b666223cc88d08a05a/Reports/PCcorrelation.PNG" alt="Your image title" width="200"/>
+
+And the histogram for the features which influenced each new axis (of 35 axes) the most is shown below
+
+<img src="https://github.com/neuromorphic-chair/ELEC5305-SomethingAwesome/blob/ccaba809e00a5bb3f05219b666223cc88d08a05a/Reports/PChist.PNG" alt="Your image title" width="200"/>
+
+This analysis revealed that features 95 and 132 were the most influential on the new axes. Min values were also explored for anti-correlation but they were more sparse (about 11 features shared the most negative correlation).
